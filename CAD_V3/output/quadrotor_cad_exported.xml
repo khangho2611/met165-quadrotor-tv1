@@ -1,0 +1,30 @@
+<mujoco model="solidworks_quadrotor_354">
+  <compiler angle="radian" meshdir="stl/" inertiafromgeom="false" balanceinertia="true"/>
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="RK4"/>
+  <asset>
+    <!-- V3: Dry frame mesh (NO payload box inside) to prevent double-payload rendering -->
+    <mesh name="frame_body" file="Quadrotor_Frame_354_Dry.STL"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0 3" dir="0 0 -1" directional="true"/>
+    <body name="base_link" pos="0 0 1.0">
+      <freejoint name="root"/>
+      <!-- Real SolidWorks V3 Mass Properties in base_link_frame (FLU) for dry UAV (no payload) -->
+      <inertial pos="-0.000860 -0.000000 0.013960" mass="1.420000"
+                fullinertia="0.00798136 0.00987183 0.01323569 0.00000000 0.00024008 -0.00000000"/>
+      <geom name="frame_visual" type="mesh" mesh="frame_body" euler="1.57079633 0 0" rgba="0.42 0.46 0.52 1" contype="0" conaffinity="0"/>
+      <geom name="frame_collision" type="box" pos="0 0 -0.02" size="0.14 0.14 0.06" rgba="0.2 0.2 0.2 0.15"/>
+      <!-- 4 BLDC Motor thrust sites (FLU: +X Forward, +Y Left, +Z Up) -->
+      <site name="motor_0" pos="0.1250 -0.1250 0.0200" size="0.012" rgba="0.9 0.2 0.2 1"/>
+      <site name="motor_1" pos="-0.1250 0.1250 0.0200" size="0.012" rgba="0.9 0.2 0.2 1"/>
+      <site name="motor_2" pos="0.1250 0.1250 0.0200" size="0.012" rgba="0.2 0.6 0.9 1"/>
+      <site name="motor_3" pos="-0.1250 -0.1250 0.0200" size="0.012" rgba="0.2 0.6 0.9 1"/>
+      <!-- Centered baseline payload (80x60x50mm, 300g, 56mm ground clearance) -->
+      <body name="payload_attached" pos="0.0000 0.0000 -0.0550">
+        <inertial pos="0 0 0" mass="0.300000"
+                  fullinertia="0.00015250 0.00022250 0.00025000 0.00000000 0.00000000 0.00000000"/>
+        <geom name="payload_geom" type="box" size="0.0400 0.0300 0.0250" rgba="0.85 0.32 0.12 1"/>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

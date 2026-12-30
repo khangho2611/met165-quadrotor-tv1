@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+matplotlib
+pillow
+mujoco>=3.0
+torch
+gymnasium
+osqp
+jupyter
+# Optional (only needed to rebuild CAD_V3 in SolidWorks 2025 on Windows):
+# pywin32

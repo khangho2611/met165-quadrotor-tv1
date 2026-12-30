@@ -1,0 +1,945 @@
+{
+  "assembly": "Quadrotor_Frame_354",
+  "assembly_path": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\assembly\\Quadrotor_Frame_354.SLDASM",
+  "version": "V3_centered_payload",
+  "payload_center_flu_mm": [
+    0.0,
+    0.0,
+    -55.0
+  ],
+  "density_calibration_note": "11_lipo_battery_6s density is calibrated in CAD to match 1.420 kg dry mass assumption; NOT a physical scale measurement.",
+  "coordinate_frame": "FLU (+X Forward, +Y Left, +Z Up)",
+  "sw_orientation": "Y-up upright (Top Plane = Floor, +X Forward, +Y Up, +Z Right)",
+  "base_link_csys_name": "base_link_frame",
+  "wheelbase_diagonal_mm": 353.5534,
+  "prop_tip_clearance_mm": 72.2,
+  "payload_ground_clearance_mm": 56.0,
+  "assembly_bbox_m": [
+    -0.2233412383381943,
+    -0.1398937577016598,
+    -0.24300880916202677,
+    0.2310560148711357,
+    0.122,
+    0.21228501951947126
+  ],
+  "configurations": {
+    "Bare_Frame": {
+      "label": "Bare_Frame",
+      "mass_kg": 0.717457,
+      "volume_m3": 0.0005228014634617713,
+      "surface_area_m2": 0.2638615601363329,
+      "com_m": [
+        -8.9e-05,
+        -0.0,
+        -0.036467
+      ],
+      "com_sw_upright_m": [
+        -8.9e-05,
+        -0.036467,
+        0.0
+      ],
+      "sw_raw_diag_kgm2": [
+        0.0029247289987440056,
+        0.003930965999946804,
+        0.0037204378580311306
+      ],
+      "sw_raw_products_kgm2": [
+        -4.921853307228028e-06,
+        2.8352042443350313e-11,
+        -1.8217311789657546e-11
+      ],
+      "fullinertia_mjcf": [
+        0.0029247289987440056,
+        0.0037204378580311306,
+        0.003930965999946804,
+        2.835204244365169e-11,
+        4.921853307228028e-06,
+        -1.8217311776766415e-11
+      ],
+      "inertia_matrix_3x3": [
+        [
+          0.0029247289987440056,
+          2.835204244365169e-11,
+          4.921853307228028e-06
+        ],
+        [
+          2.835204244365169e-11,
+          0.0037204378580311306,
+          -1.8217311776766415e-11
+        ],
+        [
+          4.921853307228028e-06,
+          -1.8217311776766415e-11,
+          0.003930965999946804
+        ]
+      ],
+      "principal_inertias_kgm2": [
+        0.0029247049248325944,
+        0.0037204378580311306,
+        0.003930990073858216
+      ],
+      "spd_valid": true,
+      "triangle_inequality_valid": true,
+      "sign_convention_used": "negated_Pxy (-Pxy, -Pxz, -Pyz)"
+    },
+    "Full_Sim_Mass": {
+      "label": "Full_Sim_Mass",
+      "mass_kg": 1.72,
+      "volume_m3": 0.0008714898627023282,
+      "surface_area_m2": 0.376517078626271,
+      "com_m": [
+        -0.00071,
+        -0.0,
+        0.001932
+      ],
+      "com_sw_upright_m": [
+        -0.00071,
+        0.001932,
+        0.0
+      ],
+      "sw_raw_diag_kgm2": [
+        0.009311674718929108,
+        0.01348587295649293,
+        0.011272327570566473
+      ],
+      "sw_raw_products_kgm2": [
+        -0.00025476532111146126,
+        2.867064219499657e-11,
+        -3.7900965901155066e-11
+      ],
+      "fullinertia_mjcf": [
+        0.009311674718929108,
+        0.011272327570566473,
+        0.01348587295649293,
+        2.8670642210596447e-11,
+        0.00025476532111146126,
+        -3.7900965765614504e-11
+      ],
+      "inertia_matrix_3x3": [
+        [
+          0.009311674718929108,
+          2.8670642210596447e-11,
+          0.00025476532111146126
+        ],
+        [
+          2.8670642210596447e-11,
+          0.011272327570566473,
+          -3.7900965765614504e-11
+        ],
+        [
+          0.00025476532111146126,
+          -3.7900965765614504e-11,
+          0.01348587295649293
+        ]
+      ],
+      "principal_inertias_kgm2": [
+        0.009296183031001055,
+        0.011272327570566476,
+        0.013501364644420985
+      ],
+      "spd_valid": true,
+      "triangle_inequality_valid": true,
+      "sign_convention_used": "negated_Pxy (-Pxy, -Pxz, -Pyz)"
+    },
+    "Dry_UAV_BaseLink": {
+      "label": "Dry_UAV_BaseLink",
+      "mass_kg": 1.42,
+      "volume_m3": 0.0006314898627023284,
+      "surface_area_m2": 0.35291707862627103,
+      "com_m": [
+        -0.00086,
+        -0.0,
+        0.01396
+      ],
+      "com_sw_upright_m": [
+        -0.00086,
+        0.01396,
+        0.0
+      ],
+      "sw_raw_diag_kgm2": [
+        0.007981364294545037,
+        0.01323568973781103,
+        0.009871833927500502
+      ],
+      "sw_raw_products_kgm2": [
+        -0.0002400752947846848,
+        2.8747541754850156e-11,
+        -4.4066630478358047e-11
+      ],
+      "fullinertia_mjcf": [
+        0.007981364294545037,
+        0.009871833927500502,
+        0.01323568973781103,
+        2.874754176955053e-11,
+        0.0002400752947846848,
+        -4.4066630272381285e-11
+      ],
+      "inertia_matrix_3x3": [
+        [
+          0.007981364294545037,
+          2.874754176955053e-11,
+          0.0002400752947846848
+        ],
+        [
+          2.874754176955053e-11,
+          0.009871833927500502,
+          -4.4066630272381285e-11
+        ],
+        [
+          0.0002400752947846848,
+          -4.4066630272381285e-11,
+          0.01323568973781103
+        ]
+      ],
+      "principal_inertias_kgm2": [
+        0.007970417823384065,
+        0.009871833927500502,
+        0.013246636208972002
+      ],
+      "spd_valid": true,
+      "triangle_inequality_valid": true,
+      "sign_convention_used": "negated_Pxy (-Pxy, -Pxz, -Pyz)"
+    }
+  },
+  "parts": {
+    "01_bottom_plate": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.095,
+        -0.043000000000000003,
+        0.0,
+        0.095,
+        0.043000000000000003,
+        0.002
+      ],
+      "dims_mm": [
+        190.0,
+        86.0,
+        2.0
+      ],
+      "com_m": [
+        -2.5164050373282993e-18,
+        8.539536561259661e-20,
+        0.001
+      ],
+      "volume_m3": 2.9286470821045166e-05,
+      "surface_area_m2": 0.031070142444551453,
+      "mass_kg": 0.04627262389725136,
+      "moments_diag_kgm2": [
+        2.529908925587716e-05,
+        0.00012654441851178924,
+        0.00015181265935173492
+      ],
+      "products_raw_kgm2": [
+        1.516579915359857e-21,
+        -4.391636369672796e-25,
+        -3.249329105084956e-23
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\01_bottom_plate.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "02_top_plate": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.095,
+        -0.043000000000000003,
+        0.0,
+        0.095,
+        0.043000000000000003,
+        0.002
+      ],
+      "dims_mm": [
+        190.0,
+        86.0,
+        2.0
+      ],
+      "com_m": [
+        -0.0014633358117537249,
+        -4.816243231944379e-19,
+        0.001
+      ],
+      "volume_m3": 2.7479695612269455e-05,
+      "surface_area_m2": 0.029381102004283177,
+      "mass_kg": 0.04341791906738574,
+      "moments_diag_kgm2": [
+        2.4872460259622974e-05,
+        0.00012203821781683586,
+        0.00014688173279708058
+      ],
+      "products_raw_kgm2": [
+        9.467373203727346e-22,
+        5.2797989344830196e-23,
+        -1.6554326134047673e-23
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\02_top_plate.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "03_clamp_plate": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.036000000000000004,
+        -0.036000000000000004,
+        0.0,
+        0.036000000000000004,
+        0.036000000000000004,
+        0.002
+      ],
+      "dims_mm": [
+        72.0,
+        72.0,
+        2.0
+      ],
+      "com_m": [
+        -5.238436502716549e-21,
+        -2.6716026163854397e-19,
+        0.001
+      ],
+      "volume_m3": 9.869125693850496e-06,
+      "surface_area_m2": 0.010653255712394357,
+      "mass_kg": 0.015593218596283785,
+      "moments_diag_kgm2": [
+        6.693989805581741e-06,
+        6.693989805581741e-06,
+        1.3377584132099293e-05
+      ],
+      "products_raw_kgm2": [
+        -4.1097305511960777e-22,
+        -1.8712324316912954e-23,
+        3.007043258855165e-23
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\03_clamp_plate.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "04_arm_cfrp": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        0.014,
+        -0.017000000000000015,
+        0.0,
+        0.1937766952966369,
+        0.017000000000000015,
+        0.005
+      ],
+      "dims_mm": [
+        179.7767,
+        34.0,
+        5.0
+      ],
+      "com_m": [
+        0.10863814988989455,
+        -6.165988989179036e-19,
+        0.0024999999999999996
+      ],
+      "volume_m3": 1.5758755148850844e-05,
+      "surface_area_m2": 0.00875566656530959,
+      "mass_kg": 0.024898833135184335,
+      "moments_diag_kgm2": [
+        9.475744303648516e-07,
+        7.406618577492301e-05,
+        7.49100150672246e-05
+      ],
+      "products_raw_kgm2": [
+        -1.496489754818235e-22,
+        1.9193362387052256e-22,
+        8.312525970431339e-24
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\04_arm_cfrp.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "05_standoff_m3x40": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.0034641016151377548,
+        -0.003,
+        0.0,
+        0.0034641016151377548,
+        0.0030000000000000005,
+        0.04
+      ],
+      "dims_mm": [
+        6.9282,
+        6.0,
+        40.0
+      ],
+      "com_m": [
+        -1.6760334664059475e-19,
+        7.717097896327192e-20,
+        0.019999999999999997
+      ],
+      "volume_m3": 9.253774937219972e-07,
+      "surface_area_m2": 0.0012797771219786546,
+      "mass_kg": 0.0024985192330493925,
+      "moments_diag_kgm2": [
+        3.409977686411104e-07,
+        3.409977686411104e-07,
+        1.5723741802382925e-08
+      ],
+      "products_raw_kgm2": [
+        1.63578197306629e-24,
+        3.3161676355254567e-25,
+        -4.08770519657172e-24
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\05_standoff_m3x40.SLDPRT",
+      "material": "Aluminum 6061-T6",
+      "density_kg_m3": 2700.0
+    },
+    "06_landing_skid_tube": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.007,
+        -0.007,
+        0.0,
+        0.007,
+        0.007,
+        0.29
+      ],
+      "dims_mm": [
+        14.0,
+        14.0,
+        290.0
+      ],
+      "com_m": [
+        4.577118014366432e-19,
+        0.0,
+        0.145
+      ],
+      "volume_m3": 1.1843804304033509e-05,
+      "surface_area_m2": 0.023769290017060372,
+      "mass_kg": 0.018713210800372942,
+      "moments_diag_kgm2": [
+        0.00013154607475545504,
+        0.00013154607475545504,
+        7.953114590158507e-07
+      ],
+      "products_raw_kgm2": [
+        7.124785219285595e-39,
+        -0.0,
+        2.3999503662476507e-37
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\06_landing_skid_tube.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "07_landing_leg_strut": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.006,
+        -0.006,
+        0.0,
+        0.006,
+        0.006,
+        0.1161
+      ],
+      "dims_mm": [
+        12.0,
+        12.0,
+        116.1
+      ],
+      "com_m": [
+        6.047203953208953e-19,
+        0.0,
+        0.05805000000000002
+      ],
+      "volume_m3": 4.012127977899522e-06,
+      "surface_area_m2": 0.008093370994178024,
+      "mass_kg": 0.006339162205081245,
+      "moments_diag_kgm2": [
+        7.217247105823607e-06,
+        7.217247105823607e-06,
+        1.9334444725497798e-07
+      ],
+      "products_raw_kgm2": [
+        1.3755646750596288e-39,
+        -1.156730828888677e-37,
+        2.3661094138230423e-38
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\07_landing_leg_strut.SLDPRT",
+      "material": "Carbon Fiber Reinforced Polymer (CFRP)",
+      "density_kg_m3": 1580.0
+    },
+    "08_landing_t_clamp": {
+      "feature_count": 22,
+      "body_count": 1,
+      "bbox_m": [
+        -0.011,
+        -0.011000000000000001,
+        -0.011,
+        0.011,
+        0.026000000000000002,
+        0.011
+      ],
+      "dims_mm": [
+        22.0,
+        37.0,
+        22.0
+      ],
+      "com_m": [
+        -1.6160683847024076e-08,
+        0.005599406982165035,
+        6.0661574774522444e-09
+      ],
+      "volume_m3": 7.199551398246498e-06,
+      "surface_area_m2": 0.004584341481754606,
+      "mass_kg": 0.008999439247808123,
+      "moments_diag_kgm2": [
+        1.284454328898267e-06,
+        6.779077246785638e-07,
+        1.3002365751342158e-06
+      ],
+      "products_raw_kgm2": [
+        -5.244183601294703e-13,
+        -8.031071521944808e-12,
+        4.406156432061429e-13
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\08_landing_t_clamp.SLDPRT",
+      "material": "Nylon PA12-CF (3D Printed)",
+      "density_kg_m3": 1250.0
+    },
+    "09_payload_rail_bracket": {
+      "feature_count": 26,
+      "body_count": 1,
+      "bbox_m": [
+        -0.075,
+        -0.019,
+        -0.03,
+        0.075,
+        0.019,
+        -0.002
+      ],
+      "dims_mm": [
+        150.0,
+        38.0,
+        28.0
+      ],
+      "com_m": [
+        3.4222389389631497e-18,
+        -9.910556203332198e-19,
+        -0.01584838759674117
+      ],
+      "volume_m3": 5.341734421080631e-05,
+      "surface_area_m2": 0.01487107921065854,
+      "mass_kg": 0.06677168026350788,
+      "moments_diag_kgm2": [
+        1.2642255094644208e-05,
+        8.633309051863881e-05,
+        9.192297419606443e-05
+      ],
+      "products_raw_kgm2": [
+        -7.916376956073896e-22,
+        -2.6478569337866068e-21,
+        7.465635260356752e-23
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\09_payload_rail_bracket.SLDPRT",
+      "material": "Nylon PA12-CF (3D Printed)",
+      "density_kg_m3": 1250.0
+    },
+    "10_payload_box_300g": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.04,
+        -0.03,
+        0.0,
+        0.04,
+        0.03,
+        0.05
+      ],
+      "dims_mm": [
+        80.0,
+        60.0,
+        50.0
+      ],
+      "com_m": [
+        1.4117215787571673e-18,
+        0.0,
+        0.025
+      ],
+      "volume_m3": 0.00024,
+      "surface_area_m2": 0.0236,
+      "mass_kg": 0.3,
+      "moments_diag_kgm2": [
+        0.00015250000000000002,
+        0.00022250000000000001,
+        0.00025
+      ],
+      "products_raw_kgm2": [
+        -8.470329472543003e-21,
+        -4.235164736271502e-21,
+        -8.470329472543003e-21
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\10_payload_box_300g.SLDPRT",
+      "material": "Payload Box (300g Calibrated)",
+      "density_kg_m3": 1250.0
+    },
+    "11_lipo_battery_6s": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.068,
+        -0.023,
+        0.0,
+        0.068,
+        0.023,
+        0.024
+      ],
+      "dims_mm": [
+        136.0,
+        46.0,
+        24.0
+      ],
+      "com_m": [
+        2.538661726505456e-18,
+        0.0,
+        0.012
+      ],
+      "volume_m3": 0.000150144,
+      "surface_area_m2": 0.021248000000000003,
+      "mass_kg": 0.5350688068764279,
+      "moments_diag_kgm2": [
+        0.00012003376900927864,
+        0.0008504026903956026,
+        0.0009190698539447442
+      ],
+      "products_raw_kgm2": [
+        -0.0,
+        9.256962999844418e-21,
+        8.049533043342973e-21
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\11_lipo_battery_6s.SLDPRT",
+      "material": "6S LiPo Battery Pack (Mass-Calibrated)",
+      "density_kg_m3": 3563.7042231219884
+    },
+    "12_esc_4in1": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.019,
+        -0.019,
+        0.0,
+        0.019,
+        0.019,
+        0.005
+      ],
+      "dims_mm": [
+        38.0,
+        38.0,
+        5.0
+      ],
+      "com_m": [
+        3.726276078493427e-20,
+        0.0,
+        0.0025
+      ],
+      "volume_m3": 7.059150456136201e-06,
+      "surface_area_m2": 0.003784722112284228,
+      "mass_kg": 0.013412385866658782,
+      "moments_diag_kgm2": [
+        1.607405157291701e-06,
+        1.6074051572917012e-06,
+        3.158925373472324e-06
+      ],
+      "products_raw_kgm2": [
+        -3.069615554396001e-24,
+        7.656030474737544e-24,
+        -2.3888976090531435e-23
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\12_esc_4in1.SLDPRT",
+      "material": "4-in-1 60A ESC PCB",
+      "density_kg_m3": 1900.0
+    },
+    "13_fc_pixhawk_cube": {
+      "feature_count": 22,
+      "body_count": 1,
+      "bbox_m": [
+        -0.027,
+        -0.021,
+        0.0,
+        0.027,
+        0.021,
+        0.016
+      ],
+      "dims_mm": [
+        54.0,
+        42.0,
+        16.0
+      ],
+      "com_m": [
+        0.0,
+        9.248568172298541e-20,
+        0.007118653736451797
+      ],
+      "volume_m3": 2.8048e-05,
+      "surface_area_m2": 0.007208000000000001,
+      "mass_kg": 0.0504864,
+      "moments_diag_kgm2": [
+        7.825535616657159e-06,
+        1.017699801665716e-05,
+        1.5808223999999998e-05
+      ],
+      "products_raw_kgm2": [
+        -0.0,
+        2.5590900200859294e-22,
+        4.115242893945959e-24
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\13_fc_pixhawk_cube.SLDPRT",
+      "material": "Pixhawk Cube Orange+ Flight Controller",
+      "density_kg_m3": 1800.0
+    },
+    "14_jetson_orin_nano": {
+      "feature_count": 25,
+      "body_count": 1,
+      "bbox_m": [
+        -0.041,
+        -0.034,
+        0.0,
+        0.041,
+        0.034,
+        0.024
+      ],
+      "dims_mm": [
+        82.0,
+        68.0,
+        24.0
+      ],
+      "com_m": [
+        1.9612789184515224e-18,
+        -2.339311687084354e-19,
+        0.007884615384615386
+      ],
+      "volume_m3": 5.657600000000001e-05,
+      "surface_area_m2": 0.026959999999999984,
+      "mass_kg": 0.11880960000000002,
+      "moments_diag_kgm2": [
+        4.071165021538463e-05,
+        5.9399029415384636e-05,
+        8.926865920000002e-05
+      ],
+      "products_raw_kgm2": [
+        6.5314080814959556e-24,
+        1.3738415096522307e-21,
+        1.7855504795250183e-21
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\14_jetson_orin_nano.SLDPRT",
+      "material": "NVIDIA Jetson Orin Nano + Heatsink",
+      "density_kg_m3": 2100.0
+    },
+    "15_gnss_mast": {
+      "feature_count": 25,
+      "body_count": 1,
+      "bbox_m": [
+        -0.022,
+        -0.022,
+        0.0,
+        0.022,
+        0.022,
+        0.08
+      ],
+      "dims_mm": [
+        44.0,
+        44.0,
+        80.0
+      ],
+      "com_m": [
+        6.683141400308883e-19,
+        2.5032737811365803e-34,
+        0.06792771084337351
+      ],
+      "volume_m3": 2.0860175219836216e-05,
+      "surface_area_m2": 0.0064528313104734334,
+      "mass_kg": 0.0292042453077707,
+      "moments_diag_kgm2": [
+        1.2705687959745689e-05,
+        1.2705687959745689e-05,
+        6.229300709985208e-06
+      ],
+      "products_raw_kgm2": [
+        -6.760443349565677e-38,
+        2.3608690004155758e-21,
+        2.6302924393643784e-38
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\15_gnss_mast.SLDPRT",
+      "material": "GNSS Mast & Antenna Dome",
+      "density_kg_m3": 1400.0
+    },
+    "16_bldc_motor_2807": {
+      "feature_count": 25,
+      "body_count": 1,
+      "bbox_m": [
+        -0.0165,
+        -0.0165,
+        0.0,
+        0.0165,
+        0.0165,
+        0.027
+      ],
+      "dims_mm": [
+        33.0,
+        33.0,
+        27.0
+      ],
+      "com_m": [
+        1.5612071959174894e-19,
+        -3.376705153263379e-35,
+        0.007621056538413955
+      ],
+      "volume_m3": 1.2696746709483147e-05,
+      "surface_area_m2": 0.003476172271197105,
+      "mass_kg": 0.053326336179829216,
+      "moments_diag_kgm2": [
+        4.637941923266656e-06,
+        4.637941923266656e-06,
+        6.890750751717291e-06
+      ],
+      "products_raw_kgm2": [
+        1.2254040310609843e-38,
+        -2.633383670513191e-22,
+        1.0589718082470495e-38
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\16_bldc_motor_2807.SLDPRT",
+      "material": "2807 1300KV BLDC Motor",
+      "density_kg_m3": 4200.0
+    },
+    "17_propeller_7in": {
+      "feature_count": 22,
+      "body_count": 1,
+      "bbox_m": [
+        -0.04618205080756893,
+        -0.07798965839643658,
+        0.0,
+        0.0889,
+        0.07798965839643661,
+        0.006
+      ],
+      "dims_mm": [
+        135.0821,
+        155.9793,
+        6.0
+      ],
+      "com_m": [
+        -1.2026904940476868e-17,
+        -3.6692785799515996e-18,
+        0.0027728834137287417
+      ],
+      "volume_m3": 8.803521681662965e-06,
+      "surface_area_m2": 0.008274318995598,
+      "mass_kg": 0.010564226017995558,
+      "moments_diag_kgm2": [
+        1.1752015192940097e-05,
+        1.1752015192940099e-05,
+        2.3488121554759764e-05
+      ],
+      "products_raw_kgm2": [
+        3.151830105012331e-21,
+        -0.0,
+        8.184281021283045e-24
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\17_propeller_7in.SLDPRT",
+      "material": "7-inch 3-Blade Polycarbonate Propeller",
+      "density_kg_m3": 1200.0
+    },
+    "18_landing_upper_socket": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.0095,
+        -0.006,
+        -0.016837920145325085,
+        0.0095,
+        0.014603999999999999,
+        0.0
+      ],
+      "dims_mm": [
+        19.0,
+        20.604,
+        16.8379
+      ],
+      "com_m": [
+        3.736473578065068e-19,
+        0.002623592638618537,
+        -0.00610531326717952
+      ],
+      "volume_m3": 4.427600491591769e-06,
+      "surface_area_m2": 0.001731593205040142,
+      "mass_kg": 0.005534500614489712,
+      "moments_diag_kgm2": [
+        2.6626428182929615e-07,
+        2.525570760526407e-07,
+        3.466996594151198e-07
+      ],
+      "products_raw_kgm2": [
+        1.7607252494813102e-23,
+        7.332394049717736e-24,
+        4.834726240377475e-08
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\18_landing_upper_socket.SLDPRT",
+      "material": "Nylon PA12-CF (3D Printed)",
+      "density_kg_m3": 1250.0
+    },
+    "19_landing_upper_collar": {
+      "feature_count": 19,
+      "body_count": 1,
+      "bbox_m": [
+        -0.009000000000000001,
+        -0.009000000000000001,
+        0.0,
+        0.009000000000000001,
+        0.009000000000000001,
+        0.014
+      ],
+      "dims_mm": [
+        18.0,
+        18.0,
+        14.0
+      ],
+      "com_m": [
+        -5.966665736681001e-19,
+        0.0,
+        0.007000000000000001
+      ],
+      "volume_m3": 1.979203371761571e-06,
+      "surface_area_m2": 0.0016022122533307947,
+      "mass_kg": 0.0024740042147019634,
+      "moments_diag_kgm2": [
+        1.127733587868312e-07,
+        1.1277335878683122e-07,
+        1.4472924656006493e-07
+      ],
+      "products_raw_kgm2": [
+        2.721164149661674e-40,
+        6.169387773708691e-40,
+        7.831170277207593e-40
+      ],
+      "file": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\parts\\19_landing_upper_collar.SLDPRT",
+      "material": "Nylon PA12-CF (3D Printed)",
+      "density_kg_m3": 1250.0
+    }
+  },
+  "exports": {
+    "step": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\step\\Quadrotor_Frame_354.STEP",
+    "assembly_stl": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\stl\\Quadrotor_Frame_354.STL",
+    "dry_frame_stl": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\stl\\Quadrotor_Frame_354_Dry.STL",
+    "full_assembly_stl": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\stl\\Quadrotor_Frame_354_Full.STL",
+    "mjcf": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\quadrotor_cad_exported.xml",
+    "interference_report": "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\interference_report.json",
+    "screenshots": [
+      "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\sw_screenshots\\Quadrotor_Frame_354_iso.png",
+      "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\sw_screenshots\\Quadrotor_Frame_354_top.png",
+      "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\sw_screenshots\\Quadrotor_Frame_354_front.png",
+      "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\sw_screenshots\\Quadrotor_Frame_354_right.png",
+      "D:\\HoMinhKhang\\PROJECT\\GITHUB_PROJECT\\DRONE\\RESEACH GAP\\MET165_QUADROTOR_DEEP_LEARNING\\CAD_V3\\output\\sw_screenshots\\Quadrotor_Frame_354_bare_iso.png"
+    ]
+  },
+  "external_reference_count": 0,
+  "interference_count": 0
+}
